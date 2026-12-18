@@ -34,3 +34,7 @@ diff -u domains.txt latest.txt
 Report a false positive to [support@findemailapi.com](mailto:support@findemailapi.com) with the domain only.
 
 [FindEmailAPI](https://findemailapi.com) · [MIT license](LICENSE)
+
+## Weekly DNS review
+
+Run `node scripts/check-mx.mjs` with Node.js 22 to compare the TXT and JSON files and check MX records. The weekly workflow lists missing, null and inconclusive results in the run summary. A missing MX record can still allow delivery via address records. A DNS timeout can be temporary. Review flagged domains before editing either file. The workflow never changes the list.
